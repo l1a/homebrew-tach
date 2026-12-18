@@ -8,8 +8,8 @@
 class Tach < Formula
   desc "Pure-Rust terminal system monitor with braille wave graphs and glow bars"
   homepage "https://github.com/l1a/tach"
-  url "https://github.com/l1a/tach/archive/refs/tags/v0.3.7.tar.gz"
-  sha256 "9ff05a5a4283a2ed50a729a1818b03d4958d72281fa4b0b68560a02adf43ad76"
+  url "https://github.com/l1a/tach/archive/refs/tags/v0.3.8.tar.gz"
+  sha256 "b880d17955bf8456ab8aa8e51506e6d444261f87fe2c23f2be6813893fccea32"
   license "GPL-3.0-or-later"
   head "https://github.com/l1a/tach.git", branch: "main"
 
